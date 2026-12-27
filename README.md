@@ -41,4 +41,6 @@ Automação em Python com estratégias configuráveis, gestão de risco, backtes
 
 Estou aberto a projetos freelance de automação, sites, dashboards e sistemas web sob medida.
 
+💼 [Fale comigo no LinkedIn](https://www.linkedin.com/in/douglasjdesouza)
+
 📍 São Paulo, SP · Brasil
