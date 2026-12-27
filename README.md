@@ -1,16 +1,41 @@
-## Hi there 👋
+# Olá, eu sou o Douglas 👋
 
-<!--
-**Douglassouza86/Douglassouza86** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor Web e Automação** — sites, sistemas, dashboards, planilhas e integrações.
 
-Here are some ideas to get you started:
+Trabalho na área administrativa e conheço de perto o problema: horas perdidas copiando dados, cruzando planilhas e refazendo relatórios. Desenvolvo soluções sob medida para simplificar essa rotina, da planilha automatizada ao sistema web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu faço
+
+- **Sites institucionais e landing pages** responsivos, rápidos e focados em contato e conversão
+- **Sistemas web sob medida** — cadastros, controles e painéis administrativos
+- **Automação de planilhas, relatórios e tarefas repetitivas** com Excel, VBA e Python
+- **Dashboards com indicadores** para acompanhar resultados sem montar relatório na mão
+- **Integração entre sistemas** por meio de APIs e coleta automatizada de dados
+
+## Tecnologias
+
+`Python` · `Excel VBA` · `HTML` · `CSS` · `JavaScript` · `Power BI` · `APIs` · `Web Scraping`
+
+## Projetos em destaque
+
+### 📊 [Processamento de Dados com Power BI](https://github.com/Douglassouza86/Processamento-de-Dados-Simplificado-com-Power-BI)
+Modelagem de dados para análise de vendas, com tabelas de clientes, produtos e calendário relacionadas à tabela fato de vendas, incluindo hierarquia de datas.
+
+### 🐍 [Pipeline de ETL com Python](https://github.com/Douglassouza86/Pieline_de_ETL_Python)
+Pipeline com Python e Pandas que lê dados de vendas em CSV, calcula métricas de desempenho e gera um novo arquivo com os resultados consolidados.
+
+### 🤖 [CryptoBot-Bybit](https://github.com/Douglassouza86/CryptoBot-Bybit)
+Automação em Python com estratégias configuráveis, gestão de risco, backtesting, logs e testes.
+
+## Como eu trabalho
+
+1. Entendo a rotina atual e onde está o retrabalho.
+2. Confirmo o escopo, o prazo e o que será entregue antes de começar.
+3. Entrego em etapas, para você acompanhar e ajustar no caminho.
+4. Deixo instruções de uso, para você não depender de mim para operar a solução.
+
+## Vamos conversar?
+
+Estou aberto a projetos freelance de automação, sites, dashboards e sistemas web sob medida.
+
+📍 São Paulo, SP · Brasil
