@@ -12,11 +12,18 @@ Trabalho na área administrativa e conheço de perto o problema: horas perdidas 
 - **Dashboards com indicadores** para acompanhar resultados sem montar relatório na mão
 - **Integração entre sistemas** por meio de APIs e coleta automatizada de dados
 
+Veja um exemplo no ar: [landing page para contabilidade](https://douglassouza86.github.io/landing-page-contabilidade/).
+
 ## Tecnologias
 
 `Python` · `Excel VBA` · `HTML` · `CSS` · `JavaScript` · `Power BI` · `APIs` · `Web Scraping`
 
 ## Projetos em destaque
+
+### 🌐 [Landing page para escritório de contabilidade](https://github.com/Douglassouza86/landing-page-contabilidade)
+Página feita para o celular, com uma guia de impostos que se explica conforme a rolagem e pedido de orçamento que abre o WhatsApp com a mensagem pronta. Feita com HTML, CSS e JavaScript puros. Projeto demonstrativo, com empresa fictícia.
+
+**[Ver a página no ar](https://douglassouza86.github.io/landing-page-contabilidade/)**
 
 ### 📗 [Automação de relatório de vendas em Excel/VBA](https://github.com/Douglassouza86/automacao-excel-vba)
 Planilha que junta arquivos de vendas, separa duplicados e erros e monta o relatório com indicadores e gráficos em um clique. Projeto demonstrativo, com dados fictícios.
@@ -39,7 +46,7 @@ Automação em Python com estratégias configuráveis, gestão de risco, backtes
 
 ## Vamos conversar?
 
-Estou aberto a projetos freelance de automação, sites, dashboards e sistemas web sob medida.
+Estou aberto a projetos freelance de sites, landing pages, automação, dashboards e sistemas web sob medida.
 
 💼 [Fale comigo no LinkedIn](https://www.linkedin.com/in/douglasjdesouza)
 
