@@ -18,6 +18,9 @@ Trabalho na área administrativa e conheço de perto o problema: horas perdidas 
 
 ## Projetos em destaque
 
+### 📗 [Automação de relatório de vendas em Excel/VBA](https://github.com/Douglassouza86/automacao-excel-vba)
+Planilha que junta arquivos de vendas, separa duplicados e erros e monta o relatório com indicadores e gráficos em um clique. Projeto demonstrativo, com dados fictícios.
+
 ### 📊 [Processamento de Dados com Power BI](https://github.com/Douglassouza86/Processamento-de-Dados-Simplificado-com-Power-BI)
 Modelagem de dados para análise de vendas, com tabelas de clientes, produtos e calendário relacionadas à tabela fato de vendas, incluindo hierarquia de datas.
 
