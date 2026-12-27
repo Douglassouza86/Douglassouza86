@@ -24,7 +24,7 @@ Planilha que junta arquivos de vendas, separa duplicados e erros e monta o relat
 ### 📊 [Processamento de Dados com Power BI](https://github.com/Douglassouza86/Processamento-de-Dados-Simplificado-com-Power-BI)
 Modelagem de dados para análise de vendas, com tabelas de clientes, produtos e calendário relacionadas à tabela fato de vendas, incluindo hierarquia de datas.
 
-### 🐍 [Pipeline de ETL com Python](https://github.com/Douglassouza86/Pieline_de_ETL_Python)
+### 🐍 [Pipeline de ETL com Python](https://github.com/Douglassouza86/Pipeline_de_ETL_Python)
 Pipeline com Python e Pandas que lê dados de vendas em CSV, calcula métricas de desempenho e gera um novo arquivo com os resultados consolidados.
 
 ### 🤖 [CryptoBot-Bybit](https://github.com/Douglassouza86/CryptoBot-Bybit)
